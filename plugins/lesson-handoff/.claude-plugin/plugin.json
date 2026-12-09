@@ -1,0 +1,10 @@
+{
+  "name": "lesson-handoff",
+  "version": "1.0.0",
+  "description": "When Claude gets something weirdly wrong, have it figure out why and fix it for next time.",
+  "author": {
+    "name": "Melvin Ordoñez"
+  },
+  "license": "MIT",
+  "keywords": ["skills", "feedback", "corrections", "workflow"]
+}

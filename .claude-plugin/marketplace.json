@@ -1,0 +1,14 @@
+{
+  "name": "claudeception-skills",
+  "description": "Claude skills I make on the side, with the help of Claude",
+  "owner": {
+    "name": "Melvin Ordoñez"
+  },
+  "plugins": [
+    {
+      "name": "lesson-handoff",
+      "source": "./plugins/lesson-handoff",
+      "description": "When Claude gets something weirdly wrong, have it figure out why and fix it for next time."
+    }
+  ]
+}
