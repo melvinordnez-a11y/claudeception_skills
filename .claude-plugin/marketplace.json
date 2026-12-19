@@ -14,6 +14,11 @@
       "name": "writing-modes",
       "source": "./plugins/writing-modes",
       "description": "Three levels of writing help, from general academic thinking to Scribe, where Claude only types your words."
+    },
+    {
+      "name": "scribe",
+      "source": "./plugins/scribe",
+      "description": "Strict writing mode for your own creative work: you talk, Claude asks questions and types your words."
     }
   ]
 }
