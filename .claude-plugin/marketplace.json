@@ -9,6 +9,11 @@
       "name": "lesson-handoff",
       "source": "./plugins/lesson-handoff",
       "description": "When Claude gets something weirdly wrong, have it figure out why and fix it for next time."
+    },
+    {
+      "name": "writing-modes",
+      "source": "./plugins/writing-modes",
+      "description": "Three levels of writing help, from general academic thinking to Scribe, where Claude only types your words."
     }
   ]
 }
