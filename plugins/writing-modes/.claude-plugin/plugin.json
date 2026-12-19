@@ -1,0 +1,10 @@
+{
+  "name": "writing-modes",
+  "version": "1.0.0",
+  "description": "Three levels of writing help, from general academic thinking to Scribe, where Claude only types your words.",
+  "author": {
+    "name": "Melvin Ordoñez"
+  },
+  "license": "MIT",
+  "keywords": ["skills", "writing", "academic", "philosophy", "authorship"]
+}
