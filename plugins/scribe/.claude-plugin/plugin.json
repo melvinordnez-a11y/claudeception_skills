@@ -1,0 +1,10 @@
+{
+  "name": "scribe",
+  "version": "1.0.0",
+  "description": "Strict writing mode for your own creative work: you talk, Claude asks questions and types your words.",
+  "author": {
+    "name": "Melvin Ordoñez"
+  },
+  "license": "MIT",
+  "keywords": ["skills", "writing", "authorship", "dictation"]
+}
